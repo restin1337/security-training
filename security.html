@@ -2,11 +2,12 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
-<title>보안 인식 훈련 안내</title>
+<title>해킹메일 훈련 안내</title>
 
 <style>
 body{
-    background:#f4f7f9;
+    /* 밝은 붉은색과 어두운 회색 그라데이션 */
+    background: linear-gradient(135deg, #8b0000, #2e2e2e);
     font-family:'Malgun Gothic',sans-serif;
     display:flex;
     justify-content:center;
@@ -20,23 +21,39 @@ body{
     background:#fff;
     padding:40px;
     border-radius:8px;
-    box-shadow:0 4px 15px rgba(0,0,0,0.1);
-    border-top:5px solid #1b5e20;
+    box-shadow:0 6px 20px rgba(0,0,0,0.5);
+    border-top:5px solid #b00000;
 }
 
 .header{
-    text-align:center;
+    text-align:left;   /* 제목 좌측 정렬 */
     margin-bottom:25px;
 }
 
-.header h2{
+.header h3{
     margin:0;
-    color:#b00000;
+    color:#000;        /* 제목 글자색 검정 */
 }
 
-.header p{
-    font-size:14px;
+/* 붉은색 + 중앙정렬 */
+.header .alert{
+    color:#b00000;
+    text-align:center;
+    margin:10px 0;
+    font-weight:bold;
+}
+
+/* 중앙정렬 */
+.header h5,
+.header h6{
+    text-align:center;
+    margin:5px 0;
     color:#444;
+}
+
+/* 파란색 강조 */
+.blue-text {
+    color:blue;
 }
 
 .notice{
@@ -52,7 +69,7 @@ body{
     width:100%;
     margin-top:25px;
     padding:14px;
-    background:#1b5e20;
+    background:#b00000;
     color:#fff;
     border:none;
     border-radius:5px;
@@ -62,48 +79,39 @@ body{
 }
 
 .btn:hover{
-    background:#2e7d32;
+    background:#7a0000;
 }
 
 .footer{
     margin-top:20px;
     font-size:12px;
-    color:#777;
+    color:#ccc;
     text-align:center;
 }
 </style>
 </head>
 
 <body>
-
 <div class="training-container">
-
-<div class="header">
-<h2>해킹메일훈련</h2>
-<p>귀하는 해킹메일 훈련 링크를 클릭하였습니다.</p>
+    <div class="header">
+        <h3>26년 육군 해킹메일 대응훈련</h3>
+        <br><br>
+        <h2 class="alert">귀하의 개인정보가 노출되었습니다.</h2>
+        <h5><span class="blue-text">사이버방호실에 신고 바랍니다.</span></h5>
+        <h6>(☎ 부대 국번 - 0188)</h6>
+        <br><br>
+    </div>
+    <div class="notice">
+        실제 공격에서는 아래와 같은 방식으로 계정 정보 입력을 <br>요구할 수 있습니다.
+        <br><br>
+        • 비밀번호 입력 요청<br>
+        • 보안 인증 요구<br>
+        • 첨부파일 실행 유도<br><br>
+        의심스러운 메일을 발견할 경우 즉시 사이버방호실에 신고<br>
+        하시기 바랍니다.
+        <br>
+    </div>
+    <button class="btn">나가기</button>
 </div>
-
-<div class="notice">
-본 페이지는 육군 사이버작전여단 훈련의 일환으로 제작된 교육 페이지입니다.<br><br>
-
-실제 공격에서는 다음과 같은 방식으로 계정 정보 입력을 요구할 수 있습니다.
-
-<br><br>
-• 비밀번호 입력 요청<br>
-• 보안 인증 요구<br>
-• 첨부파일 실행 유도
-
-<br><br>
-의심스러운 메일을 발견할 경우 즉시 사이버방호실(0188)에 신고하시기 바랍니다.
-</div>
-
-<button class="btn">나가기</button>
-
-<div class="footer">
-육군 사이버작전여단 201작전대
-</div>
-
-</div>
-
 </body>
 </html>
